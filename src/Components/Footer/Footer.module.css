@@ -1,0 +1,94 @@
+/* Footer.module.css */
+
+.footer {
+  background-color: #000;
+  color: #757575;
+  padding: 50px 0 20px;
+  width: 100%;
+}
+
+.container {
+  width: 75%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Social Icons */
+.social {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  font-size: 22px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.social svg {
+  transition: 0.3s ease;
+}
+
+.social svg:hover {
+  color: #b3b3b3;
+  transform: scale(1.1);
+}
+
+/* Links Grid */
+.linksGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.linksGrid ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.linksGrid li {
+  margin-bottom: 16px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.linksGrid li:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* Copyright */
+.copyright {
+  font-size: 13px;
+  margin-top: 10px;
+  color: #757575;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .linksGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .container {
+    width: 90%;
+  }
+}
+
+@media (max-width: 600px) {
+  .linksGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .social {
+    gap: 18px;
+    font-size: 20px;
+  }
+
+  .linksGrid li {
+    margin-bottom: 12px;
+  }
+}
